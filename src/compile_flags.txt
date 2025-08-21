@@ -1,0 +1,5 @@
+-std=c11
+-Wall
+-I./deps/freetype/include
+-I./deps/freetype/include/freetype2
+
